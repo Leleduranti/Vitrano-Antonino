@@ -10,35 +10,8 @@
     <meta property="og:title" content="VITRANO ANTONINO | Termoidraulica, Caldaie e Climatizzatori a Siracusa">
     <meta property="og:description" content="Caldaie, climatizzatori, impianti gas e sanitari a Siracusa e provincia. Preventivo gratuito.">
     <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Plumber", "name": "Vitrano Antonino", "telephone": "+393407997667", "email": "antoninovitrano@hotmail.it", "vatID": "01873540890", "address": {"@type": "PostalAddress", "streetAddress": "Via dei Servi di Maria 139", "addressLocality": "Siracusa", "postalCode": "96100", "addressRegion": "SR", "addressCountry": "IT"}, "areaServed": ["Siracusa", "Augusta", "Avola", "Noto", "Floridia", "Solarino", "Priolo Gargallo", "Melilli", "Lentini", "Carlentini", "Pachino", "Rosolini"], "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "08:00", "closes": "13:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "14:00", "closes": "17:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "08:00", "closes": "13:00"}]}</script>
-    <!-- Caricamento Tailwind CSS -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <!-- Font Google Inter -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    fontFamily: {
-                        sans: ['Inter', 'sans-serif'],
-                    },
-                    colors: {
-                        vitrano: {
-                            blue: '#263082',
-                            darkblue: '#1B2261',
-                            deep: '#131847',
-                            ice: '#0EA5E9',
-                            icelight: '#E0F2FE',
-                            warm: '#EA580C',
-                            warmlight: '#FFEDD5',
-                            bg: '#F4F6FB'
-                        }
-                    }
-                }
-            }
-        }
-    </script>
+    <link rel="preload" href="assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="assets/style.css">
     <!-- Animazioni sobrie ed eleganti allo scorrimento (con supporto reduced-motion) -->
     <style>
         .reveal-on-scroll {
@@ -221,9 +194,9 @@ html.hold .w,html.hold .hero-l,html.hold .hero-r,html.hold .view-in{animation-pl
 <a href="https://wa.me/393407997667?text=Buongiorno%20Vitrano%20Antonino,%20vorrei%20informazioni%20o%20un%20preventivo." target="_blank" rel="noopener noreferrer" class="px-7 py-4 rounded-2xl bg-emerald-500 text-white font-extrabold text-center hover:bg-emerald-600 transition">WhatsApp 340 799 7667</a>
 <a href="tel:+390931704320" class="px-7 py-4 rounded-2xl border-2 border-white/40 text-white font-bold text-center hover:bg-white/10 transition">0931 704320</a></div></div>
 <div class="lg:col-span-5 hero-r grid grid-cols-2 gap-4">
-<img src="img/foto1.jpg" alt="Caldaia a condensazione installata a parete" class="float-a col-span-2 h-52 sm:h-60 w-full object-cover rounded-3xl border-4 border-white/20 shadow-2xl">
-<img src="img/foto2.jpg" alt="Unità esterne di climatizzazione installate su staffe" class="float-b h-40 sm:h-44 w-full object-cover rounded-3xl border-4 border-white/20 shadow-2xl">
-<img src="img/foto3.jpg" alt="Tubazioni in rame per impianto gas metano" class="float-a h-40 sm:h-44 w-full object-cover rounded-3xl border-4 border-white/20 shadow-2xl"></div></div></section>
+<img src="img/foto1.jpg" width="900" height="428" fetchpriority="high" decoding="async" alt="Caldaia a condensazione installata a parete" class="float-a col-span-2 h-52 sm:h-60 w-full object-cover rounded-3xl border-4 border-white/20 shadow-2xl">
+<img src="img/foto2.jpg" width="640" height="480" decoding="async" alt="Unità esterne di climatizzazione installate su staffe" class="float-b h-40 sm:h-44 w-full object-cover rounded-3xl border-4 border-white/20 shadow-2xl">
+<img src="img/foto3.jpg" width="640" height="480" decoding="async" alt="Tubazioni in rame per impianto gas metano" class="float-a h-40 sm:h-44 w-full object-cover rounded-3xl border-4 border-white/20 shadow-2xl"></div></div></section>
 <section class="relative z-10 -mt-12 pb-4"><div class="max-w-5xl mx-auto px-4"><div class="grid grid-cols-3 gap-3 sm:gap-6 rounded-3xl bg-white shadow-2xl shadow-indigo-950/10 border border-slate-200 p-5 sm:p-8 text-center">
 <div><div class="text-3xl sm:text-5xl font-black text-vitrano-blue"><span data-count="12">12</span></div><p class="mt-1 text-xs sm:text-sm font-bold text-slate-600">Comuni serviti</p></div>
 <div><div class="text-3xl sm:text-5xl font-black text-vitrano-blue"><span data-count="3">3</span></div><p class="mt-1 text-xs sm:text-sm font-bold text-slate-600">Marchi di fiducia</p></div>
@@ -356,9 +329,37 @@ html.hold .w,html.hold .hero-l,html.hold .hero-r,html.hold .view-in{animation-pl
                         <p class="text-lg sm:text-xl font-extrabold leading-snug text-white">
                             "Vitrano. Una storia di famiglia, una garanzia di esperienza, un impegno che continua nel tempo."
                         </p>
-                        <footer class="mt-4 pt-3 border-t border-indigo-800 text-xs sm:text-sm text-indigo-200 font-semibold">
-                            <span>VITRANO ANTONINO • Via dei Servi di Maria 139, Siracusa</span>
-                        </footer>
+                        <footer class="bg-vitrano-deep text-indigo-100 border-t border-indigo-900">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 grid gap-8 sm:grid-cols-2 lg:grid-cols-4 text-sm">
+        <div>
+            <p class="text-base font-black tracking-tight text-white">VITRANO ANTONINO</p>
+            <p class="mt-2 leading-relaxed">Termoidraulica, caldaie, climatizzatori e impianti gas a Siracusa e provincia.</p>
+        </div>
+        <div>
+            <p class="font-bold text-white mb-2">Sedi</p>
+            <p>Sede operativa: Via dei Servi di Maria 139, 96100 Siracusa (SR)</p>
+            <p class="mt-1">Sede legale: Viale Tica 167, 96100 Siracusa (SR)</p>
+            <p class="mt-1">P.IVA 01873540890</p>
+        </div>
+        <div>
+            <p class="font-bold text-white mb-2">Contatti</p>
+            <p><a href="tel:+393407997667" class="hover:text-white underline-offset-2 hover:underline">Cell / WhatsApp 340 799 7667</a></p>
+            <p class="mt-1"><a href="tel:+390931704320" class="hover:text-white underline-offset-2 hover:underline">Fisso 0931 704320</a></p>
+            <p class="mt-1 break-all"><a href="mailto:antoninovitrano@hotmail.it" class="hover:text-white underline-offset-2 hover:underline">antoninovitrano@hotmail.it</a></p>
+        </div>
+        <div>
+            <p class="font-bold text-white mb-2">Orari</p>
+            <p>Lun - Ven: 8:00 - 13:00 e 14:00 - 17:00</p>
+            <p>Sabato: 8:00 - 13:00</p>
+        </div>
+    </div>
+    <div class="border-t border-indigo-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex flex-col sm:flex-row gap-2 sm:items-center sm:justify-between text-xs text-indigo-200">
+            <span>&copy; 2026 Vitrano Antonino. Tutti i diritti riservati.</span>
+            <button type="button" onclick="apriPrivacyModal(event)" class="self-start sm:self-auto font-bold underline underline-offset-2 hover:text-white">Informativa privacy e cookie</button>
+        </div>
+    </div>
+</footer>
                     </blockquote>
                 </div>
             </div>
@@ -621,7 +622,7 @@ html.hold .w,html.hold .hero-l,html.hold .hero-r,html.hold .view-in{animation-pl
                             <span class="w-6 h-6 rounded-full bg-vitrano-ice text-white text-xs flex items-center justify-center font-bold">4</span>
                             Scelta corretta dei BTU
                         </h4>
-                        <p class="text-sm text-slate-600 leading-relaxed">Una macchina troppo piccola lavora sempre al massimo consumando di più; usa il nostro calcolatore qui sopra per individuare la potenza ideale.</p>
+                        <p class="text-sm text-slate-600 leading-relaxed">Una macchina troppo piccola lavora sempre al massimo consumando di più; usa il nostro <a href="#/calcolatori" class="font-bold text-vitrano-blue underline">calcolatore nella pagina Calcolatori e Prezzi</a> per individuare la potenza ideale.</p>
                     </div>
                 </div>
             </div>
@@ -1676,9 +1677,37 @@ html.hold .w,html.hold .hero-l,html.hold .hero-r,html.hold .view-in{animation-pl
         </div>
     </section></div>
 </main>
-<footer class="mt-4 pt-3 border-t border-indigo-800 text-xs sm:text-sm text-indigo-200 font-semibold">
-                            <span>VITRANO ANTONINO • Via dei Servi di Maria 139, Siracusa</span>
-                        </footer><!-- BARRA RAPIDA FISSA IN BASSO SOLO SU MOBILE (<768px) -->
+<footer class="bg-vitrano-deep text-indigo-100 border-t border-indigo-900">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 grid gap-8 sm:grid-cols-2 lg:grid-cols-4 text-sm">
+        <div>
+            <p class="text-base font-black tracking-tight text-white">VITRANO ANTONINO</p>
+            <p class="mt-2 leading-relaxed">Termoidraulica, caldaie, climatizzatori e impianti gas a Siracusa e provincia.</p>
+        </div>
+        <div>
+            <p class="font-bold text-white mb-2">Sedi</p>
+            <p>Sede operativa: Via dei Servi di Maria 139, 96100 Siracusa (SR)</p>
+            <p class="mt-1">Sede legale: Viale Tica 167, 96100 Siracusa (SR)</p>
+            <p class="mt-1">P.IVA 01873540890</p>
+        </div>
+        <div>
+            <p class="font-bold text-white mb-2">Contatti</p>
+            <p><a href="tel:+393407997667" class="hover:text-white underline-offset-2 hover:underline">Cell / WhatsApp 340 799 7667</a></p>
+            <p class="mt-1"><a href="tel:+390931704320" class="hover:text-white underline-offset-2 hover:underline">Fisso 0931 704320</a></p>
+            <p class="mt-1 break-all"><a href="mailto:antoninovitrano@hotmail.it" class="hover:text-white underline-offset-2 hover:underline">antoninovitrano@hotmail.it</a></p>
+        </div>
+        <div>
+            <p class="font-bold text-white mb-2">Orari</p>
+            <p>Lun - Ven: 8:00 - 13:00 e 14:00 - 17:00</p>
+            <p>Sabato: 8:00 - 13:00</p>
+        </div>
+    </div>
+    <div class="border-t border-indigo-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex flex-col sm:flex-row gap-2 sm:items-center sm:justify-between text-xs text-indigo-200">
+            <span>&copy; 2026 Vitrano Antonino. Tutti i diritti riservati.</span>
+            <button type="button" onclick="apriPrivacyModal(event)" class="self-start sm:self-auto font-bold underline underline-offset-2 hover:text-white">Informativa privacy e cookie</button>
+        </div>
+    </div>
+</footer><!-- BARRA RAPIDA FISSA IN BASSO SOLO SU MOBILE (<768px) -->
     <div class="fixed bottom-0 inset-x-0 z-50 md:hidden bg-white/95 backdrop-blur-md border-t border-slate-200 px-3 py-2.5 shadow-[0_-4px_12px_rgba(0,0,0,0.08)]">
         <div class="grid grid-cols-2 gap-2.5">
             <a href="tel:+393407997667" class="py-3 px-3 rounded-xl bg-vitrano-blue text-white font-bold text-xs sm:text-sm flex items-center justify-center gap-1.5 shadow-sm active:scale-95 transition">
@@ -1699,56 +1728,78 @@ html.hold .w,html.hold .hero-l,html.hold .hero-r,html.hold .view-in{animation-pl
     <div id="privacy-modal" class="hidden fixed inset-0 z-50 bg-slate-950/75 backdrop-blur-sm flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="privacy-modal-title">
         <div class="bg-white rounded-3xl max-w-2xl w-full max-h-[90vh] overflow-y-auto shadow-2xl border border-slate-200 text-slate-900">
             <div class="sticky top-0 bg-white/95 backdrop-blur-md px-6 py-4 border-b border-slate-200 flex items-center justify-between">
-                <span class="px-3 py-1 rounded-full bg-indigo-50 text-vitrano-blue text-xs font-extrabold uppercase tracking-wider">Informativa Privacy • GDPR</span>
+                <span class="px-3 py-1 rounded-full bg-indigo-50 text-vitrano-blue text-xs font-extrabold uppercase tracking-wider">Informativa Privacy &bull; GDPR</span>
                 <button type="button" id="close-privacy-btn" onclick="chiudiPrivacyModal()" aria-label="Chiudi informativa privacy" class="p-2 rounded-xl text-slate-500 hover:bg-slate-100 hover:text-slate-900 transition">
-                    <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
-                        <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
-                    </svg>
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" /></svg>
                 </button>
             </div>
-
             <div class="p-6 sm:p-8 space-y-5 text-sm text-slate-700 leading-relaxed">
                 <div>
-                    <h3 id="privacy-modal-title" class="text-2xl font-extrabold text-vitrano-blue mb-1">Informativa sul Trattamento dei Dati Personali</h3>
-                    <p class="text-xs text-slate-500 font-semibold">Aggiornata al 2026 • Ai sensi del Regolamento UE 2016/679 (GDPR)</p>
+                    <h3 id="privacy-modal-title" class="text-2xl font-extrabold text-vitrano-blue mb-1">Informativa sul trattamento dei dati personali</h3>
+                    <p class="text-xs text-slate-500 font-semibold">Ai sensi degli artt. 13-14 del Regolamento UE 2016/679 (GDPR) &bull; Ultimo aggiornamento: dicembre 2026</p>
                 </div>
-
                 <div class="p-4 rounded-2xl bg-vitrano-bg border border-slate-200 space-y-1">
-                    <p class="font-extrabold text-slate-900">1. Titolare del Trattamento</p>
-                    <p><strong>Titolare:</strong> Vitrano Antonino</p>
-                    <p><strong>Partita IVA:</strong> 01873540890</p>
-                    <p><strong>Sede legale:</strong> Viale Tica 167, Siracusa (SR)</p>
-                    <p><strong>Sede operativa:</strong> Via dei Servi di Maria 139, Siracusa (SR)</p>
+                    <p class="font-extrabold text-slate-900">1. Titolare del trattamento</p>
+                    <p><strong>Vitrano Antonino</strong> (ditta individuale) &bull; P.IVA 01873540890</p>
+                    <p><strong>Sede legale:</strong> Viale Tica 167, 96100 Siracusa (SR)</p>
+                    <p><strong>Sede operativa:</strong> Via dei Servi di Maria 139, 96100 Siracusa (SR)</p>
                     <p><strong>Email:</strong> <a href="mailto:antoninovitrano@hotmail.it" class="text-vitrano-blue font-semibold underline">antoninovitrano@hotmail.it</a></p>
-                    <p><strong>Telefono:</strong> Cell / WhatsApp <a href="tel:+393407997667" class="font-semibold text-slate-900">340 799 7667</a> • Fisso <a href="tel:+390931704320" class="font-semibold text-slate-900">0931 704320</a></p>
-                    <p class="text-xs text-slate-500 pt-1"><em>Nota:</em> un eventuale indirizzo PEC potrà essere indicato e integrato in futuro in questa sezione.</p>
+                    <p><strong>Telefono:</strong> <a href="tel:+393407997667" class="font-semibold text-slate-900">340 799 7667</a> &bull; <a href="tel:+390931704320" class="font-semibold text-slate-900">0931 704320</a></p>
                 </div>
-
                 <div>
-                    <h4 class="font-extrabold text-slate-900 mb-1">2. Tipologia di Dati Raccolti e Finalità</h4>
-                    <p>
-                        I dati personali forniti volontariamente tramite il modulo di richiesta preventivo o tramite contatto telefonico/WhatsApp/email (nome, numero di telefono, comune di riferimento, tipologia di intervento e dettagli descrittivi) sono trattati esclusivamente per rispondere alle richieste di informazioni, sopralluoghi o preventivi relativi ai servizi di termoidraulica, caldaie, climatizzazione, impianti gas, sanitari, elettrodomestici e attività correlate.
-                     Se indichi un indirizzo email (facoltativo), lo utilizziamo anche per inviarti una conferma automatica di ricezione della richiesta.</p>
+                    <h4 class="font-extrabold text-slate-900 mb-1">2. Quali dati trattiamo</h4>
+                    <p>Trattiamo i dati che ci fornisci volontariamente tramite il modulo di preventivo, il telefono, WhatsApp o l'email: <strong>nome, numero di telefono, indirizzo email (facoltativo), comune, tipo di intervento richiesto e il testo del tuo messaggio</strong>. Il sito non richiede e non raccoglie categorie particolari di dati.</p>
+                    <p class="mt-2">Il server che ospita il sito può registrare automaticamente dati tecnici di navigazione (ad esempio l'indirizzo IP) per sicurezza e corretto funzionamento.</p>
                 </div>
-
                 <div>
-                    <h4 class="font-extrabold text-slate-900 mb-1">3. Base Giuridica e Modalità del Trattamento</h4>
-                    <p>
-                        Il trattamento si basa sul consenso dell'interessato e sull'esecuzione di misure precontrattuali adottate su richiesta dello stesso. I dati sono trattati con strumenti cartacei ed elettronici adeguatamente protetti, evitando usi impropri o cessioni non autorizzate a terzi.
-                    </p>
+                    <h4 class="font-extrabold text-slate-900 mb-1">3. Perché li trattiamo e su quale base</h4>
+                    <ul class="list-disc pl-5 space-y-1">
+                        <li><strong>Rispondere alla tua richiesta</strong> di informazioni, sopralluogo o preventivo: art. 6, par. 1, lett. b) GDPR (misure precontrattuali adottate su tua richiesta). La casella nel modulo serve a confermare che hai letto questa informativa.</li>
+                        <li><strong>Adempiere a obblighi di legge</strong> (ad esempio fiscali e contabili), se la richiesta porta a un contratto: art. 6, par. 1, lett. c).</li>
+                        <li><strong>Tutelare un nostro diritto</strong> in caso di contestazioni: art. 6, par. 1, lett. f) (legittimo interesse).</li>
+                    </ul>
+                    <p class="mt-2">I tuoi dati <strong>non sono usati per marketing, né per profilazione</strong>, e non sono sottoposti a decisioni automatizzate.</p>
                 </div>
-
                 <div>
-                    <h4 class="font-extrabold text-slate-900 mb-1">4. Conservazione dei Dati e Diritti dell'Interessato</h4>
-                    <p>
-                        I dati sono conservati per il tempo strettamente necessario a gestire la richiesta e gli eventuali adempimenti tecnici, fiscali o di legge. In qualsiasi momento puoi esercitare i diritti previsti dagli artt. 15–22 del GDPR (accesso, rettifica, cancellazione, limitazione o opposizione) scrivendo a <a href="mailto:antoninovitrano@hotmail.it" class="text-vitrano-blue font-semibold underline">antoninovitrano@hotmail.it</a> o contattando i recapiti indicati.
-                    </p>
+                    <h4 class="font-extrabold text-slate-900 mb-1">4. Il conferimento dei dati è obbligatorio?</h4>
+                    <p>Nome, comune e almeno un recapito (telefono o email) sono necessari per poterti rispondere: se mancano, non possiamo dare seguito alla richiesta. Gli altri campi sono facoltativi.</p>
                 </div>
-
+                <div>
+                    <h4 class="font-extrabold text-slate-900 mb-1">5. A chi comunichiamo i dati</h4>
+                    <p>I dati sono trattati dal titolare e da persone autorizzate. Per gestire il sito ci avvaliamo di fornitori che agiscono come responsabili del trattamento:</p>
+                    <ul class="list-disc pl-5 space-y-1 mt-2">
+                        <li><strong>Google</strong> (Google Sheets e Google Apps Script), dove vengono registrate le richieste inviate dal modulo e da cui parte l'eventuale email di conferma.</li>
+                        <li>Il fornitore del servizio di hosting del sito.</li>
+                        <li>Consulenti e professionisti (ad esempio il commercialista), solo se la richiesta diventa un rapporto contrattuale.</li>
+                    </ul>
+                    <p class="mt-2">Se scegli di scriverci con i pulsanti <strong>WhatsApp</strong> o <strong>Email</strong>, il messaggio passa dal servizio che usi (ad esempio WhatsApp/Meta o il tuo fornitore di posta), che tratta i dati secondo la propria informativa. I dati non sono diffusi né venduti.</p>
+                </div>
+                <div>
+                    <h4 class="font-extrabold text-slate-900 mb-1">6. Trasferimenti fuori dall'Unione Europea</h4>
+                    <p>Google può trattare dati anche in Paesi extra UE, in particolare negli Stati Uniti. Il trasferimento avviene con le garanzie previste dal GDPR, come la decisione di adeguatezza sul Data Privacy Framework UE-USA o le clausole contrattuali standard.</p>
+                </div>
+                <div>
+                    <h4 class="font-extrabold text-slate-900 mb-1">7. Per quanto tempo conserviamo i dati</h4>
+                    <ul class="list-disc pl-5 space-y-1">
+                        <li>Richieste che non portano a un contratto: <strong>fino a 12 mesi</strong> dalla richiesta, poi cancellazione.</li>
+                        <li>Se si instaura un rapporto contrattuale: per la sua durata e poi per il tempo richiesto dalla legge (in generale <strong>10 anni</strong> per i documenti fiscali e contabili).</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-extrabold text-slate-900 mb-1">8. I tuoi diritti</h4>
+                    <p>Puoi chiedere in qualsiasi momento l'accesso ai tuoi dati, la rettifica, la cancellazione, la limitazione del trattamento, la portabilità e opporti al trattamento (artt. 15-22 GDPR), scrivendo a <a href="mailto:antoninovitrano@hotmail.it" class="text-vitrano-blue font-semibold underline">antoninovitrano@hotmail.it</a> o telefonando ai recapiti indicati sopra. Rispondiamo di norma entro 30 giorni.</p>
+                    <p class="mt-2">Se ritieni che il trattamento violi la normativa, hai diritto di proporre reclamo al <strong>Garante per la protezione dei dati personali</strong> (<a href="https://www.garanteprivacy.it" target="_blank" rel="noopener noreferrer" class="text-vitrano-blue font-semibold underline">www.garanteprivacy.it</a>).</p>
+                </div>
+                <div>
+                    <h4 class="font-extrabold text-slate-900 mb-1">9. Cookie e tecnologie simili</h4>
+                    <p>Il sito <strong>non usa cookie di profilazione, statistici o pubblicitari</strong>. Usa solo la memoria temporanea del browser (sessionStorage) per ricordare, durante la visita, il servizio scelto e precompilare il modulo; i dati si cancellano alla chiusura della scheda. Font, stili e script sono ospitati sul sito stesso, senza richiamare servizi esterni di tracciamento. I link verso Instagram e WhatsApp portano a siti di terzi, che hanno proprie informative e propri cookie.</p>
+                </div>
+                <div>
+                    <h4 class="font-extrabold text-slate-900 mb-1">10. Minori e aggiornamenti</h4>
+                    <p>Il modulo è rivolto a persone maggiori di 14 anni. Questa informativa può essere aggiornata: la versione in vigore è sempre quella pubblicata su questa pagina.</p>
+                </div>
                 <div class="pt-2 flex flex-col sm:flex-row gap-3 justify-end">
-                    <button type="button" onclick="chiudiPrivacyModal()" class="py-3 px-6 rounded-xl bg-vitrano-blue text-white font-bold text-sm hover:bg-vitrano-darkblue transition">
-                        Ho compreso, chiudi
-                    </button>
+                    <button type="button" onclick="chiudiPrivacyModal()" class="py-3 px-6 rounded-xl bg-vitrano-blue text-white font-bold text-sm hover:bg-vitrano-darkblue transition">Ho compreso, chiudi</button>
                 </div>
             </div>
         </div>
